@@ -1,7 +1,7 @@
 
 # API Integration Examples
 
-This document provides multiple ways to connect to **AlphaLLM**, including Local Engine (BCI), HTTP GET/POST, WebSocket communication, and integration inside a Python application.
+This document provides multiple ways to connect to **Nectar-X-Studio**, including Local Engine (BCI), HTTP GET/POST, WebSocket communication, and integration inside a Python application.
 
 ---
 
